@@ -1,0 +1,9 @@
+MONGODB_URI=mongodb+srv://<user>:<pass>@cluster.mongodb.net/ndem_shield?retryWrites=true&w=majority
+JWT_SECRET=remplacez_par_une_longue_phrase_secrète
+TWILIO_ACCOUNT_SID=ACxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+TWILIO_AUTH_TOKEN=xxxxxxxxxxxxxxxxxxxxxxxxxxxx
+TWILIO_PHONE_NUMBER=+237xxxxxxxxx
+FIREBASE_PROJECT_ID=ndem-shield
+FIREBASE_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----"
+FIREBASE_CLIENT_EMAIL=firebase-adminsdk@ndem-shield.iam.gserviceaccount.com
+PORT=3000
